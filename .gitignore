@@ -1,0 +1,16 @@
+# Ignore system files
+AppData/
+Desktop/
+Documents/
+Downloads/
+Music/
+Pictures/
+Videos/
+
+# Ignore browser data
+*.log
+*.tmp
+
+# Ignore other common files
+Thumbs.db
+.DS_Store
